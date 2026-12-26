@@ -79,6 +79,7 @@ A non-exhaustive list of providers commonly tracked as Neoclouds. Research each 
 - **[Nscale](https://nscale.com/)** `Provider` — Large-scale AI infrastructure across U.S. and Europe, including Stargate Norway.
 - **[Civo](https://www.civo.com/)** `Provider` — Kubernetes-focused cloud with GPU offerings.
 - **[Nebul](https://nebul.com/)** `Provider` — Sovereign AI cloud provider recognized by Gartner.
+- **[Apidly Cloud](https://apidly.com/)** `Provider` — Managed GPU servers for AI, billed by the second from prepaid credit, with an API, CLI and MCP server. Operated by APIDLY LTD (England and Wales).
 
 ### Asia-Pacific / Regional
 
