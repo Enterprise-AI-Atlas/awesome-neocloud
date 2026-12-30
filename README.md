@@ -102,6 +102,7 @@ Independent ratings and benchmark reports comparing GPU cloud providers.
 
 Analyst and industry research on the Neocloud segment.
 
+- **[AI Factory Atlas](https://aifactoryatlas.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_neocloud)** `Platform` - Global data center and AI compute atlas with 11,425 mapped facilities, reported vs modeled MW, GPU hosting and compute estimates, CSV/GeoJSON export, API access and US 3D footprint twins (free account required for records; paid Individual $4.99/mo or Team $99/mo).
 - **[Is Nvidia Competing With Its GPU Cloud Partners?](https://www.forbes.com/sites/karlfreund/2025/06/17/is-nvidia-competing-with-its-gpu-cloud-partners/)** `Analysis` — Forbes analysis of DGX Cloud Lepton and NVIDIA's cloud partner dynamics.
 - **[NVIDIA and Nebius Partner to Scale Full-Stack AI Cloud](https://nvidianews.nvidia.com/news/nvidia-and-nebius-partner-to-scale-full-stack-ai-cloud)** `News` — NVIDIA's $2B investment in Nebius and expanded partnership.
 - **[Nvidia's AI Cloud ecosystem reaches six continents](https://www.aichatdaily.com/ai-business/nvidia-s-ai-cloud-ecosystem-reaches-six-continents)** `News` — Summary of Exemplar Cloud tier expansion and regional partners.
@@ -160,6 +161,7 @@ Open-source and vendor software used by Neoclouds to build multi-tenant AI cloud
 | NVIDIA agentic skills & MCP servers | [awesome-nvidia-agentic-skills-mcp](https://github.com/Enterprise-AI-Atlas/awesome-nvidia-agentic-skills-mcp) |
 | NVIDIA Base Command Manager | [awesome-nvidia-base-command-manager](https://github.com/Enterprise-AI-Atlas/awesome-nvidia-base-command-manager) |
 | Local LLMs | [awesome-local-llms](https://github.com/Enterprise-AI-Atlas/awesome-local-llms) |
+| Global data center locations and power models | [AI Factory Atlas](https://aifactoryatlas.com) |
 
 ---
 
